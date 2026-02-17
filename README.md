@@ -1,1 +1,6 @@
-# contact_book_0217
+# Contact Book CLI
+
+Kontakt qo‘shish va qidirish dasturi.
+
+## Run
+python main.py
